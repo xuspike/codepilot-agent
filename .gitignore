@@ -1,0 +1,23 @@
+# 后端 (Python/FastAPI)
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.env
+
+# 前端 (Node.js/Next.js)
+node_modules/
+.next/
+dist/
+build/
+.env.local
+
+# 数据库/Docker
+pgdata/
+*.log
+
+# 操作系统/IDE
+.DS_Store
+.idea/
+.vscode/
